@@ -3,7 +3,7 @@
     "relation": ["delegate_permission/common.handle_all_urls"],
     "target": {
       "namespace": "android_app",
-      "package_name": "com.dinnermatch.app",
+      "package_name": "com.alexmcostantini.dinnermatch",
       "sha256_cert_fingerprints": [
         "6C:EB:18:7D:1C:50:D7:CF:DA:DD:49:2A:8A:FA:0E:00:05:B9:D4:78:BA:97:4B:6B:5B:50:AB:76:7F:36:68:2E"
       ]
