@@ -5,7 +5,8 @@
       "namespace": "android_app",
       "package_name": "com.alexmcostantini.dinnermatch",
       "sha256_cert_fingerprints": [
-        "6C:EB:18:7D:1C:50:D7:CF:DA:DD:49:2A:8A:FA:0E:00:05:B9:D4:78:BA:97:4B:6B:5B:50:AB:76:7F:36:68:2E"
+        "6C:EB:18:7D:1C:50:D7:CF:DA:DD:49:2A:8A:FA:0E:00:05:B9:D4:78:BA:97:4B:6B:5B:50:AB:76:7F:36:68:2E",
+        "58:08:B3:49:70:A2:5B:F1:10:26:DC:75:A9:7A:F1:87:CB:24:62:8C:0A:A9:13:B2:8A:6B:E5:E1:DD:EF:7E:CB"
       ]
     }
   }
